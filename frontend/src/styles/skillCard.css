@@ -1,0 +1,48 @@
+.skill-card {
+  background: white;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.15);
+}
+
+/* Buttons hover */
+.skill-actions button {
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.skill-actions button:hover {
+  transform: scale(1.03);
+}
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #eee;
+  border-radius: 5px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.progress {
+  height: 100%;
+  background: linear-gradient(90deg, #6c63ff, #9b8cff);
+}
+
+.skill-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.skill-actions .danger {
+  background: #ff4d4f;
+  color: white;
+}
